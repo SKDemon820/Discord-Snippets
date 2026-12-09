@@ -1,6 +1,6 @@
 /* Change spoiler style (Telegram dots) */
 /* Text */
-span.spoilerContent_0_7_Rr {
+span.obscured.spoilerContent_0_7_Rr.hidden_0_7_Rr {
     background: url("https://raw.githubusercontent.com/SKDemon820/Discord-Snippets/refs/heads/main/resources/text_spoiler_snow.png");
     background-size: 130px;
     opacity: 60%;
