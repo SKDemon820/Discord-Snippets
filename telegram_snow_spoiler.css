@@ -1,0 +1,27 @@
+/* Change spoiler style (Telegram dots) */
+/* Text */
+span.spoilerContent_0_7_Rr {
+    background: url("https://i.imgur.com/FM5xejX.png");
+    background-size: 130px;
+    opacity: 60%;
+    --fade: 3px; /* Intensity of fade-out on edge */
+    mask: linear-gradient(to right, transparent, black var(--fade), black calc(100% - var(--fade)), transparent),
+    linear-gradient(to bottom, transparent, black var(--fade), black calc(100% - var(--fade)), transparent);
+    mask-composite: intersect;
+}
+.spoilerMarkdownContent_0_7_Rr {
+    background-color: transparent /* Removes background on revealed text */
+}
+/* Image */
+.hiddenMosaicItem_BwHv05 {
+    filter: blur(16px) brightness(.9) !important;
+    transform: scale(1.15)
+}
+.spoilerWarning_0_7_Rr {
+    width: inherit;
+    height: inherit;
+    color: transparent !important;
+    background: url("https://i.imgur.com/Xic70tK.png");
+    background-size: 180px;
+    opacity: 60%;
+}
