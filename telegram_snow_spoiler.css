@@ -1,7 +1,7 @@
 /* Change spoiler style (Telegram dots) */
 /* Text */
 span.spoilerContent_0_7_Rr {
-    background: url("https://i.imgur.com/FM5xejX.png");
+    background: url("https://raw.githubusercontent.com/SKDemon820/Discord-Snippets/refs/heads/main/resources/text_spoiler_snow.png");
     background-size: 130px;
     opacity: 60%;
     --fade: 3px; /* Intensity of fade-out on edge */
@@ -21,7 +21,7 @@ span.spoilerContent_0_7_Rr {
     width: inherit;
     height: inherit;
     color: transparent !important;
-    background: url("https://i.imgur.com/Xic70tK.png");
+    background: url("https://raw.githubusercontent.com/SKDemon820/Discord-Snippets/refs/heads/main/resources/image_spoiler_snow.png");
     background-size: 180px;
     opacity: 60%;
 }
