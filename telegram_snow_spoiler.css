@@ -10,7 +10,20 @@ span.obscured.spoilerContent_0_7_Rr.hidden_0_7_Rr {
     mask-composite: intersect;
 }
 .spoilerMarkdownContent_0_7_Rr {
-    background-color: transparent /* Removes background on revealed text */
+    background-color: transparent; /* Removes background on revealed text */
+}
+/* Kinda break up obvious tiling in multiple adjacent spoilers since Discord still doesn't support random() :sob: */
+span.obscured.spoilerContent_0_7_Rr.hidden_0_7_Rr:nth-child(3n), span.obscured.spoilerContent_0_7_Rr.hidden_0_7_Rr:nth-child(19n) {
+    background-position-x: 31px
+}
+span.obscured.spoilerContent_0_7_Rr.hidden_0_7_Rr:nth-child(5n), span.obscured.spoilerContent_0_7_Rr.hidden_0_7_Rr:nth-child(9n) {
+    background-position-y: 13px
+}
+span.obscured.spoilerContent_0_7_Rr.hidden_0_7_Rr:nth-child(7n), span.obscured.spoilerContent_0_7_Rr.hidden_0_7_Rr:nth-child(13n) {
+    background-position-x: 17px
+}
+span.obscured.spoilerContent_0_7_Rr.hidden_0_7_Rr:nth-child(11n), span.obscured.spoilerContent_0_7_Rr.hidden_0_7_Rr:nth-child(15n) {
+    background-position-x: 7px
 }
 /* Image */
 .hiddenMosaicItem_BwHv05 {
